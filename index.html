@@ -171,9 +171,11 @@ a { color: inherit; }
 .lijstkop { margin: 0 0 16px; }
 .ster { font-size: .5em; font-weight: 500; vertical-align: super; line-height: 0; margin-left: 1px; }
 .voetnoot { font-size: 13.5px; font-weight: 400; color: var(--inkt-gedempt); }
-.voetnoot.rechts { margin: 12px 0 0; text-align: right; }
+.voetnoot.rechts { margin: 40px 0 0; text-align: right; }
+main > section.met-voetnoot { padding-bottom: 24px; }
+.split > .voetnoot.rechts { grid-column: 1 / -1; margin-top: -24px; }
 .brain-sec { padding: 56px 0; }
-.brain-sec > .wrap:first-child > .quote { margin-top: 0; }
+.about .quote { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
 .brain h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .brain p.text { margin: 16px 0 0; font-size: 17px; color: var(--ink-soft); }
 .brain p.text strong { font-weight: 700; color: var(--ink); }
@@ -346,7 +348,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
     </div>
   </section>
 
-  <section class="dark-sec" aria-labelledby="eigendom">
+  <section class="dark-sec met-voetnoot" aria-labelledby="eigendom">
     <div class="wrap split">
       <div>
         <p class="label">Wat je krijgt</p>
@@ -362,8 +364,8 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
         <li><span><b>Jouw IP<sup class="ster">*</sup>.</b> Wat we bouwen, is 100% van jou. Geen verrassingen.</span></li>
         <li><span><b>Exit.</b> Je kunt morgen verder zonder Filip.</span></li>
       </ul>
-      <p class="voetnoot rechts">* IP = Intellectual Property</p>
       </div>
+    <p class="voetnoot rechts">* IP = Intellectual Property</p>
     </div>
   </section>
 
@@ -429,18 +431,6 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
       </ul>
     </div>
   </section>
-  <section class="brain-sec" aria-label="Klant aan het woord">
-    <div class="wrap">
-      <figure class="quote">
-        <a class="client" href="https://www.puurreizen.com/" rel="noopener" target="_blank" aria-label="Website van Puur Reizen (opent in een nieuw venster)"><img src="assets/klanten/puur-reizen.svg" alt="" width="132" height="144"></a>
-        <div>
-          <blockquote><p>“Met zijn ruime ervaring leerde Filip ons kritisch kijken naar onze interne werking. Hij verbeterde onze bestaande tools en processen met de hulp van AI. De assistent die hij voor ons bouwde, is een extra medewerker die blijft bijleren en ons al veel tijd heeft bespaard. En meteen hebben we ook onze IT terug in eigen handen genomen.”</p></blockquote>
-        </div>
-        <figcaption><b>Koen en Sophie</b>, bestuurders Puur Reizen · november 2026</figcaption>
-      </figure>
-    </div>
-  </section>
-
   <section class="about" aria-labelledby="over">
     <div class="wrap grid">
       <div>
@@ -449,6 +439,13 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
         <p class="text">Filip weet hoe moeilijk IT-transformatie kan zijn, bij banken, verzekeraars en de overheid: organisaties waar IT geen dag mag stilvallen. Die ervaring zet hij nu in bij kleinere bedrijven.</p>
         <p class="text">Filip werkt als Forward Deployed Engineer: bij de klant zelf, naast je mensen, tot het werkt.</p>
         <div class="actions"><a class="btn ghost" href="https://filiptruyens.be/nl/ervaring.html">Ervaring Filip<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 2.5h4.5V7M13.5 2.5 7 9"/></svg></a></div>
+        <figure class="quote">
+        <a class="client" href="https://www.puurreizen.com/" rel="noopener" target="_blank" aria-label="Website van Puur Reizen (opent in een nieuw venster)"><img src="assets/klanten/puur-reizen.svg" alt="" width="132" height="144"></a>
+        <div>
+        <blockquote><p>“Met zijn ruime ervaring leerde Filip ons kritisch kijken naar onze interne werking. Hij verbeterde onze bestaande tools en processen met de hulp van AI. De assistent die hij voor ons bouwde, is een extra medewerker die blijft bijleren en ons al veel tijd heeft bespaard. En meteen hebben we ook onze IT terug in eigen handen genomen.”</p></blockquote>
+        </div>
+        <figcaption><b>Koen en Sophie</b>, bestuurders Puur Reizen · november 2026</figcaption>
+        </figure>
       </div>
       <div>
       <p class="label mute">Kerncijfers</p>
@@ -480,7 +477,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
 
 <footer class="foot">
   <div class="wrap">
-    <span>Bijgewerkt op 3 december 2026 · v49 · Deze site gebruikt geen cookies</span>
+    <span>Bijgewerkt op 3 december 2026 · v50 · Deze site gebruikt geen cookies</span>
     <span class="company">Fender ICT bv · Goudbloemlaan 12, 2970 Schilde, België · Ondernemingsnummer BE0465.243.969 · RPR Antwerpen, afdeling Antwerpen</span>
   </div>
 </footer>
