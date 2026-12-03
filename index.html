@@ -169,7 +169,7 @@ a { color: inherit; }
 /* Van second brain naar company brain */
 .brain { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: start; }
 .lijstkop { margin: 0 0 16px; }
-.brain-sec { padding: 88px 0; }
+.brain-sec { padding: 56px 0; }
 .brain-sec > .wrap:first-child > .quote { margin-top: 0; }
 .brain h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .brain p.text { margin: 16px 0 0; font-size: 17px; color: var(--ink-soft); }
@@ -183,13 +183,13 @@ a { color: inherit; }
 .needs.blocks { margin-top: 20px; }
 
 /* Testimonial: logo links, citaat rechts */
-.quote { margin: 72px 0 0; display: grid; grid-template-columns: 132px minmax(0, 1fr); column-gap: 48px; align-items: center; }
+.quote { margin: 72px 0 0; display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 32px; align-items: center; }
 .quote .client { grid-row: 1 / span 2; display: block; border-radius: 8px; transition: opacity .15s ease; }
 .quote .client:hover { opacity: .85; }
-.quote img { width: 132px; height: auto; display: block; }
+.quote img { width: 96px; height: auto; display: block; }
 .quote blockquote { margin: 0; }
-.quote blockquote p { margin: 0; max-width: 780px; font-size: clamp(19px, 2.1vw, 23px); font-weight: 600; letter-spacing: -0.01em; line-height: 1.5; color: var(--ink); }
-.quote figcaption { margin-top: 18px; font-size: 15px; font-weight: 500; color: var(--ink-soft); }
+.quote blockquote p { margin: 0; max-width: 680px; font-size: 17px; font-weight: 500; line-height: 1.6; color: var(--ink); }
+.quote figcaption { margin-top: 12px; font-size: 14px; font-weight: 500; color: var(--ink-soft); }
 .quote figcaption b { font-weight: 700; color: var(--ink); }
 
 /* Herkenbaar en Controle: tekst links, lijst rechts */
@@ -388,7 +388,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
           <h4>Kiezen</h4>
           <p class="who">Advies</p>
           <p class="tarief">Uurtarief <span class="niveau" role="img" aria-label="hoogste uurtarief"><i class="aan"></i><i class="aan"></i><i class="aan"></i></span></p>
-          <ul><li>Welke applicatie vervang je eerst?</li><li>Wat laat je staan?</li></ul>
+          <ul><li>Welke applicatie vervang je eerst?</li><li>Wat laat je staan en koppel je op een veilige manier?</li></ul>
         </li>
         <li class="step">
           <span class="n">04</span>
@@ -419,7 +419,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
         <li><span><b>Consultants die komen en gaan.</b> De kennis moet bij jou blijven, niet bij hen.</span></li>
         <li><span><b>Alles tegelijk vervangen.</b> Begin met één applicatie die veel kost en weinig past. Laat staan wat goed werkt.</span></li>
         <li><span><b>Een bouwer die de sleutels houdt.</b> Staat de code op zijn account, dan heb je één lock-in geruild voor een andere.</span></li>
-        <li><span><b>Bouwen zonder je mensen.</b> Een applicatie die het team niet mee vormgaf, gebruikt het team niet.</span></li>
+        <li><span><b>Bouwen zonder je mensen.</b> Een applicatie die het team niet mee vormgaf, zal niet gebruikt worden.</span></li>
         <li><span><b>Je data achterlaten.</b> Zonder een goede transitie begin je opnieuw van nul. Haal eerst je gegevens uit het oude pakket.</span></li>
       </ul>
     </div>
@@ -442,13 +442,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
         <p class="label">Wie</p>
         <h2 id="over">Filip Truyens</h2>
         <p class="text">Filip weet hoe moeilijk IT-transformatie kan zijn, bij banken, verzekeraars en de overheid: organisaties waar IT geen dag mag stilvallen. Die ervaring zet hij nu in bij kleinere bedrijven.</p>
-        <p class="text">Filip werkt als Forward Deployed Engineer: bij de klant zelf, naast je mensen, tot het werkt. Dat vraagt vier dingen:</p>
-        <ul class="needs fde">
-          <li>Bouwen: hij bouwt de oplossing zelf in co-creation, met AI, en koppelt aan je eigen systemen</li>
-          <li>Strategie: hij adviseert de directie en rekent de business case uit</li>
-          <li>IT en security: hij kent de regels, spreekt de taal van je IT-partner en koppelt AI veilig</li>
-          <li>Mensen: hij betrekt je team van bij de start, tot het werkt</li>
-        </ul>
+        <p class="text">Filip werkt als Forward Deployed Engineer: bij de klant zelf, naast je mensen, tot het werkt.</p>
         <div class="actions"><a class="btn ghost" href="https://filiptruyens.be/nl/ervaring.html">Ervaring Filip<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 2.5h4.5V7M13.5 2.5 7 9"/></svg></a></div>
       </div>
       <div>
@@ -481,7 +475,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
 
 <footer class="foot">
   <div class="wrap">
-    <span>Bijgewerkt op 3 december 2026 · v45 · Deze site gebruikt geen cookies</span>
+    <span>Bijgewerkt op 3 december 2026 · v46 · Deze site gebruikt geen cookies</span>
     <span class="company">Fender ICT bv · Goudbloemlaan 12, 2970 Schilde, België · Ondernemingsnummer BE0465.243.969 · RPR Antwerpen, afdeling Antwerpen</span>
   </div>
 </footer>
