@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Advisory by Fender ICT</title>
-<meta name="description" content="AI-advies en meebouwen voor kleine bedrijven, door Filip Truyens. Eén aanspreekpunt, en jij houdt de controle over je IT, je data en je AI.">
+<meta name="description" content="Strategisch AI-advies voor ondernemers, door Filip Truyens. Van SaaS naar je eigen apps, in volle eigendom: licenties, apps, data en broncode op jouw naam.">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI Advisory by Fender ICT">
-<meta property="og:description" content="Van idee tot AI met waarde. Samen met je team, en helemaal van jou.">
+<meta property="og:description" content="Herover controle over je IT. Van SaaS naar je eigen apps. In volle eigendom.">
 <meta property="og:url" content="https://fenderict.be/">
 <meta property="og:image" content="https://fenderict.be/assets/og.png?v=43">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AI Advisory by Fender ICT · Van idee tot AI met waarde. Samen met je team, en helemaal van jou.">
+<meta property="og:image:alt" content="AI Advisory by Fender ICT · Herover controle over je IT. Van SaaS naar je eigen apps. In volle eigendom.">
 <link rel="canonical" href="https://fenderict.be/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/Geist-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -132,9 +132,14 @@ a { color: inherit; }
 .services .steps { margin-top: 40px; }
 /* Tarief per stap */
 .step .tarief { margin: 4px 0 0 16px; font-size: 14px; color: var(--ink-soft); }
-.step .tarief b { font-weight: 700; letter-spacing: 0.06em; color: var(--accent-text); }
+.step .tarief { display: flex; align-items: center; gap: 8px; }
+.step .tarief .gratis { font-weight: 600; color: var(--accent-text); }
+.niveau { display: inline-flex; align-items: flex-end; gap: 3px; height: 14px; vertical-align: -1px; }
+.niveau i { display: block; width: 5px; border-radius: 2px; background: var(--inkt-gedempt); opacity: .3; }
+.niveau i:nth-child(1) { height: 6px; } .niveau i:nth-child(2) { height: 10px; } .niveau i:nth-child(3) { height: 14px; }
+.niveau i.aan { background: var(--oranje); opacity: 1; }
 .rates-note { margin: 24px 0 0; max-width: 760px; font-size: 16px; color: var(--ink-soft); }
-.rates-note .eur { font-weight: 700; letter-spacing: 0.06em; color: var(--accent-text); }
+.rates-note .niveau { margin-right: 4px; }
 .section-head { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
 .section-head h2 { margin: 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .cards { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
@@ -163,7 +168,9 @@ a { color: inherit; }
 
 /* Van second brain naar company brain */
 .brain { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: start; }
+.lijstkop { margin: 0 0 16px; }
 .brain-sec { padding: 88px 0; }
+.brain-sec > .wrap:first-child > .quote { margin-top: 0; }
 .brain h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .brain p.text { margin: 16px 0 0; font-size: 17px; color: var(--ink-soft); }
 .brain p.text strong { font-weight: 700; color: var(--ink); }
@@ -301,8 +308,8 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
 
     <div class="hero-body">
       <p class="label">AI Advisory by Fender ICT</p>
-      <h1>Van idee tot AI met waarde. <span>Samen met je team, en helemaal van jou.</span></h1>
-      <p class="lead">Filip zoekt met je mee waar AI tijd wint, bouwt de oplossing bij jou ter plaatse, en blijft tot je team er vlot mee werkt. Eén aanspreekpunt, van het eerste gesprek tot het resultaat. Alles wat we samen bouwen, blijft eigendom van&nbsp;je&nbsp;bedrijf.</p>
+      <h1>Herover controle over je IT. <span>Van SaaS naar je eigen apps. In volle eigendom.</span></h1>
+      <p class="lead">Strategisch AI-advies voor ondernemers. Filip loopt mee in je bedrijf, bouwt samen met je team de applicaties die je vandaag huurt, en zet alles op jouw naam: licenties, apps, data en&nbsp;broncode.</p>
       <div class="actions">
         <a class="btn" href="#contact"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="m2.5 4.5 5.5 4.5 5.5-4.5"/></svg>Plan 15 minuten</a>
         <a class="btn ghost" href="https://filiptruyens.be/nl/over-mij.html">Over Filip<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 2.5h4.5V7M13.5 2.5 7 9"/></svg></a>
@@ -315,83 +322,90 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
 </header>
 
 <main>
-  <section class="pain" aria-labelledby="herkenbaar">
+  <section class="pain" aria-labelledby="waarom">
     <div class="wrap split">
       <div>
-        <p class="label">Herkenbaar?</p>
-        <h2 id="herkenbaar">Je bedrijf draait op wat in een paar hoofden zit.</h2>
-        <p class="text">Iedereen zegt dat je iets met AI moet doen. Maar een tool kopen of een cursus volgen verandert weinig aan je werkweek. Wat ontbreekt, is iemand die het bij jou komt bouwen.</p>
+        <p class="label">Waarom nu</p>
+        <h2 id="waarom">Bouwen is goedkoper geworden dan huren.</h2>
+        <p class="text">Vandaag huur je software die voor duizend bedrijven tegelijk gemaakt is. Het pakket bepaalt hoe je werkt, en wat er niet in past, hou je bij in Excel.</p>
+        <p class="text">Wat vroeger een team ontwikkelaars en een jaar werk vroeg, bouw je nu met AI in weken.</p>
       </div>
+      <div>
+      <p class="label lijstkop">Old-school IT</p>
       <ul class="needs own-list">
-        <li><span><b>Plannen.</b> Een order verschuift of een chauffeur valt uit. De hele planning moet opnieuw, met de hand.</span></li>
-        <li><span><b>Zoeken.</b> Die offerte van vorig jaar staat ergens in een mailbox, een gedeelde map of op de laptop van een collega die net met verlof is.</span></li>
-        <li><span><b>Overtypen.</b> Een bestelling uit de mail gaat met de hand naar het ERP, en daarna nog eens naar de boekhouding.</span></li>
-        <li><span><b>Locked.</b> Je IT-leverancier bepaalt mee hoe je werkt en wat het kost. Overstappen is duur, dus je blijft.</span></li>
+        <li><span><b>Dure licenties.</b> Je betaalt per gebruiker, elk jaar meer.</span></li>
+        <li><span><b>Duur onderhoud.</b> Elke aanpassing is een offerte.</span></li>
+        <li><span><b>Bedroevende dienstverlening.</b> Een incident of een wijziging duurt weken.</span></li>
+        <li><span><b>Lock-in.</b> Je IT-leverancier heeft de controle over je data en bepaalt mee hoe je werkt. Overstappen is duur, dus je blijft.</span></li>
       </ul>
+      </div>
     </div>
   </section>
 
-  <section class="dark-sec" aria-labelledby="controle">
+  <section class="dark-sec" aria-labelledby="eigendom">
     <div class="wrap split">
       <div>
-        <p class="label">Controle</p>
-        <h2 id="controle">Neem de controle over je IT terug.</h2>
-        <p class="text"><strong>Vendor lock-in</strong> betekent dat je vastzit aan één of meer IT-leveranciers, omdat je data, toepassingen of accounts bij hen liggen. Het gevaar: zij bepalen de prijs, overstappen wordt duur, en valt er één weg, dan kun je niet meer aan je eigen gegevens.</p>
-        <p class="text">Daarom begint elk traject met de <a href="#cartografie">cartografie</a>: van wie is wat? Wat eigenlijk van jou hoort te zijn, haalt Filip terug naar je bedrijf.</p>
+        <p class="label">Wat je krijgt</p>
+        <h2 id="eigendom">IT in volle eigendom.</h2>
+        <p class="text">Neem niet langer genoegen met een SaaS-pakket dat maar half past bij de werking van je bedrijf.</p>
       </div>
+      <div>
+      <p class="label lijstkop">IT in the era of AI</p>
       <ul class="needs own-list">
-        <li><span><b>Je data.</b> Je kunt ze zelf exporteren, wanneer je wil.</span></li>
-        <li><span><b>Je toepassingen.</b> Accounts, licenties en code zijn eigendom van je bedrijf.</span></li>
-        <li><span><b>Je AI.</b> De kennis, instructies en assistenten die we bouwen, horen bij jou. Je neemt ze mee naar een andere AI-tool.</span></li>
-        <li><span><b>Je exit.</b> Wisselen van leverancier kan altijd.</span></li>
+        <li><span><b>Je applicaties.</b> Helemaal op maat van hoe jij werkt.</span></li>
+        <li><span><b>Je broncode.</b> In een eigen GitHub-repository van je bedrijf.</span></li>
+        <li><span><b>Je data.</b> Op je eigen accounts, altijd exporteerbaar.</span></li>
+        <li><span><b>Je IP (Intellectual Property).</b> Wat we bouwen, is 100% van jou. Geen verrassingen.</span></li>
+        <li><span><b>Je exit.</b> Je kunt morgen verder zonder Filip.</span></li>
       </ul>
+      </div>
     </div>
   </section>
 
   <section class="services" aria-labelledby="aanpak">
     <div class="wrap">
       <div class="section-head">
-        <p class="label">Aanpak</p>
-        <h2 id="aanpak">Van cartografie tot aftercare.</h2>
+        <p class="label">Hoe</p>
+        <h2 id="aanpak">We bouwen zelf, samen.</h2>
       </div>
       <ol class="steps">
-        <li class="step" id="cartografie">
+        <li class="step">
           <span class="n">01</span>
+          <h4>Meelopen</h4>
+          <p class="who">Advies</p>
+          <p class="tarief"><b class="gratis">1 dag, gratis</b></p>
+          <ul><li>Filip loopt mee in je bedrijf</li><li>Hij leert waar het wringt</li></ul>
+        </li>
+        <li class="step" id="cartografie">
+          <span class="n">02</span>
           <h4>Cartografie</h4>
           <p class="who">Advies</p>
-          <p class="tarief">Uurtarief <b>€€€</b></p>
-          <ul><li>Wat kost je IT vandaag?</li><li>Welke tools en partners heb je?</li><li>Eigendom en contracten</li><li>Welke data koppelbaar is, en hoe goed ze is</li></ul>
-        </li>
-        <li class="step">
-          <span class="n">02</span>
-          <h4>Strategie en plan</h4>
-          <p class="who">Advies</p>
-          <p class="tarief">Uurtarief <b>€€€</b></p>
-          <ul><li>Waar AI loont, en waar niet</li><li>Wat je terugneemt van leveranciers</li><li>Een eerlijke business case, met een nulmeting</li></ul>
+          <p class="tarief">Uurtarief <span class="niveau" role="img" aria-label="hoogste uurtarief"><i class="aan"></i><i class="aan"></i><i class="aan"></i></span></p>
+          <ul><li>Van wie is wat?</li><li>Welke SaaS of gekochte software gebruik je?</li><li>Wat kosten ze?</li><li>Welke data, accounts en contracten liggen bij wie?</li></ul>
         </li>
         <li class="step">
           <span class="n">03</span>
-          <h4>Bouw</h4>
-          <p class="who">Meebouwen</p>
-          <p class="tarief">Uurtarief <b>€</b></p>
-          <ul><li>Op locatie, naast je mensen</li><li>Op je eigen accounts</li><li>Klein beginnen, snel resultaat</li></ul>
+          <h4>Kiezen</h4>
+          <p class="who">Advies</p>
+          <p class="tarief">Uurtarief <span class="niveau" role="img" aria-label="hoogste uurtarief"><i class="aan"></i><i class="aan"></i><i class="aan"></i></span></p>
+          <ul><li>Welke applicatie vervang je eerst?</li><li>Wat laat je staan?</li></ul>
         </li>
         <li class="step">
           <span class="n">04</span>
-          <h4>Opleiding</h4>
-          <p class="who">Training</p>
-          <p class="tarief">Uurtarief <b>€€</b></p>
-          <ul><li>Je team leert ermee werken</li><li>Elke medewerker een eigen second brain</li><li>Wettelijk verplicht: AI-geletterdheid (AI Act, art. 4)</li><li>De belangrijkste fase</li></ul>
+          <h4>Bouwen en overzetten</h4>
+          <p class="who">Meebouwen</p>
+          <p class="tarief">Uurtarief <span class="niveau" role="img" aria-label="laagste uurtarief"><i class="aan"></i><i></i><i></i></span></p>
+          <ul><li>Samen met je team</li><li>Op je eigen accounts</li><li>Met de transitie van je data</li></ul>
         </li>
         <li class="step">
           <span class="n">05</span>
-          <h4>Aftercare</h4>
-          <p class="who">Advies en training</p>
-          <p class="tarief">Uurtarief <b>€€€ / €€</b></p>
-          <ul><li>Onderhoud en extra training</li><li>Skills en context nakijken bij elk nieuw model</li><li>Technology watch</li></ul>
+          <h4>Opleiden</h4>
+          <p class="who">Training</p>
+          <p class="tarief">Uurtarief <span class="niveau" role="img" aria-label="middelste uurtarief"><i class="aan"></i><i class="aan"></i><i></i></span></p>
+          <ul><li>Teamtraining en workshops</li><li>Je mensen kunnen zelf aan de slag</li></ul>
         </li>
       </ol>
-      <p class="rates-note"><span class="eur">€€€</span> hoogste uurtarief, <span class="eur">€</span> laagste. Het hoogste tarief betaal je alleen voor het korte advieswerk. Het meeste werk, het bouwen, loopt aan het laagste tarief.</p>
+      <p class="rates-note"><span class="niveau" role="img" aria-label="Drie streepjes"><i class="aan"></i><i class="aan"></i><i class="aan"></i></span> hoogste uurtarief, <span class="niveau" role="img" aria-label="één streepje"><i class="aan"></i><i></i><i></i></span> laagste. Het hoogste tarief betaal je alleen voor het korte advieswerk. Het meeste werk, het bouwen, loopt aan het laagste tarief.</p>
     </div>
   </section>
 
@@ -403,40 +417,14 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
       </div>
       <ul class="needs own-list">
         <li><span><b>Consultants die komen en gaan.</b> De kennis moet bij jou blijven, niet bij hen.</span></li>
-        <li><span><b>Licenties zonder de rest.</b> Zonder koppelingen, context en opleiding blijft AI een slimme zoekmachine.</span></li>
-        <li><span><b>Eindeloos tools vergelijken.</b> Een korte proef met echte taken zegt meer dan een vergelijking op papier.</span></li>
-        <li><span><b>Geen officiële weg.</b> Dan gebruikt je team gratis AI-tools, buiten elk toezicht.</span></li>
-        <li><span><b>Te groot beginnen.</b> Begin met twee of drie processen die veel tijd kosten en makkelijk te koppelen zijn.</span></li>
-        <li><span><b>Eerst een datawarehouse.</b> Duur en veel onderhoud. Kijk eerst wat je rechtstreeks kunt koppelen.</span></li>
+        <li><span><b>Alles tegelijk vervangen.</b> Begin met één applicatie die veel kost en weinig past. Laat staan wat goed werkt.</span></li>
+        <li><span><b>Een bouwer die de sleutels houdt.</b> Staat de code op zijn account, dan heb je één lock-in geruild voor een andere.</span></li>
+        <li><span><b>Bouwen zonder je mensen.</b> Een applicatie die het team niet mee vormgaf, gebruikt het team niet.</span></li>
+        <li><span><b>Je data achterlaten.</b> Zonder een goede transitie begin je opnieuw van nul. Haal eerst je gegevens uit het oude pakket.</span></li>
       </ul>
     </div>
   </section>
-  <section class="brain-sec" aria-labelledby="kennis">
-    <div class="wrap brain">
-      <div>
-        <p class="label">Second brain en company brain</p>
-        <h2 id="kennis">De echte winst zit in de kennis van je bedrijf.</h2>
-        <p class="text"><strong>AI introduceren is geen IT-project.</strong> Het verandert hoe iedereen werkt. Elke medewerker krijgt een eigen assistent, een second brain. Wat het team weet, komt samen in één gedeelde laag: een company brain dat groeit met wat het team vastlegt.</p>
-        <p class="text">Vier bouwstenen bepalen hoeveel AI oplevert. Ze bouwen op elkaar.</p>
-        <ul class="needs own-list blocks">
-          <li><span><b>Context.</b> Wat AI over je bedrijf moet weten: je doelen, je klanten, je toon en de regels. Dan begint AI niet telkens van nul.</span></li>
-          <li><span><b>Koppelingen.</b> AI werkt met je echte gegevens: mail, agenda, boekhouding, ERP. Zonder koppelingen blijft AI een hulpmiddel in de marge.</span></li>
-          <li><span><b>Skills.</b> Een vaste werkwijze, één keer uitgeschreven. Een offerte, een klacht, een verslag: iedereen krijgt hetzelfde resultaat, in de stijl van je bedrijf.</span></li>
-          <li><span><b>Ritme.</b> AI gaat zelf aan de slag op vaste momenten. Elke maandag om 7 uur een overzicht van open orders en klachten, klaar voor je eerste overleg.</span></li>
-        </ul>
-        <p class="text">Het is een lus, geen eenmalig project. Je bedrijf verandert en de technologie ook.</p>
-      </div>
-      <div>
-        <p class="label mute">Wat je hiervoor nodig hebt</p>
-        <ul class="needs">
-          <li>Copilot, Claude of ChatGPT met een teamplan</li>
-          <li>Een zaakvoerder die er duidelijk voor kiest</li>
-          <li>IT als partner, van bij het begin</li>
-          <li>Een collega die mee trekt</li>
-          <li>Een partner die het uitrolt tot het werkt</li>
-        </ul>
-      </div>
-    </div>
+  <section class="brain-sec" aria-label="Klant aan het woord">
     <div class="wrap">
       <figure class="quote">
         <a class="client" href="https://www.puurreizen.com/" rel="noopener" target="_blank" aria-label="Website van Puur Reizen (opent in een nieuw venster)"><img src="assets/klanten/puur-reizen.svg" alt="" width="132" height="144"></a>
@@ -453,10 +441,10 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
       <div>
         <p class="label">Wie</p>
         <h2 id="over">Filip Truyens</h2>
-        <p class="text">Filip weet hoe moeilijk IT-transformatie kan zijn, bij banken, verzekeraars en de overheid: organisaties waar fouten duur zijn. Die ervaring zet hij nu in bij kleinere bedrijven.</p>
+        <p class="text">Filip weet hoe moeilijk IT-transformatie kan zijn, bij banken, verzekeraars en de overheid: organisaties waar IT geen dag mag stilvallen. Die ervaring zet hij nu in bij kleinere bedrijven.</p>
         <p class="text">Filip werkt als Forward Deployed Engineer: bij de klant zelf, naast je mensen, tot het werkt. Dat vraagt vier dingen:</p>
         <ul class="needs fde">
-          <li>Bouwen: hij bouwt de oplossing zelf, met AI, in je eigen systemen</li>
+          <li>Bouwen: hij bouwt de oplossing zelf in co-creation, met AI, en koppelt aan je eigen systemen</li>
           <li>Strategie: hij adviseert de directie en rekent de business case uit</li>
           <li>IT en security: hij kent de regels, spreekt de taal van je IT-partner en koppelt AI veilig</li>
           <li>Mensen: hij betrekt je team van bij de start, tot het werkt</li>
@@ -479,7 +467,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
       <div>
         <p class="label">Contact</p>
         <h2 id="contact">Eén gesprek van 15 minuten.</h2>
-        <p class="text">Vertel waar je tijd naartoe gaat. Filip zegt eerlijk of AI kan helpen, en waar.</p>
+        <p class="text">Vertel welke applicaties je vandaag huurt.</p>
       </div>
       <dl>
         <dt>E</dt><dd><a href="mailto:filip@fenderict.be?subject=Gesprek%20van%2015%20minuten">filip@fenderict.be</a></dd>
@@ -493,7 +481,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
 
 <footer class="foot">
   <div class="wrap">
-    <span>Bijgewerkt op 3 december 2026 · v43 · Deze site gebruikt geen cookies</span>
+    <span>Bijgewerkt op 3 december 2026 · v44 · Deze site gebruikt geen cookies</span>
     <span class="company">Fender ICT bv · Goudbloemlaan 12, 2970 Schilde, België · Ondernemingsnummer BE0465.243.969 · RPR Antwerpen, afdeling Antwerpen</span>
   </div>
 </footer>
