@@ -5,25 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Advisory by Fender ICT</title>
 <meta name="description" content="AI-advies en meebouwen voor kleine bedrijven, door Filip Truyens. Eén aanspreekpunt, en jij houdt de controle over je IT, je data en je AI.">
-<meta name="theme-color" content="#0B1F33">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI Advisory by Fender ICT">
 <meta property="og:description" content="Van idee tot AI met waarde. Samen met je team, en helemaal van jou.">
 <meta property="og:url" content="https://fenderict.be/">
-<meta property="og:image" content="https://fenderict.be/assets/og.png?v=32">
+<meta property="og:image" content="https://fenderict.be/assets/og.png?v=43">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="AI Advisory by Fender ICT · Van idee tot AI met waarde. Samen met je team, en helemaal van jou.">
 <link rel="canonical" href="https://fenderict.be/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/Manrope-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Geist-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* AI Advisory by Fender ICT. Kleuren en fonts uit het brandbook v1 (oktober 2026).
+/* AI Advisory by Fender ICT. Huisstijl 4 (december 2026): licht, zonder donkere achtergronden,
+   inkt alleen voor tekst en lijnen, één accent in oranje, Geist en JetBrains Mono.
    Fonts staan op de eigen server: geen verkeer naar Google, geen cookies. */
 @font-face {
-  font-family: "Manrope";
-  src: url("assets/fonts/Manrope-Variable-latin.woff2") format("woff2");
-  font-weight: 400 800;
+  font-family: "Geist";
+  src: url("assets/fonts/Geist-Variable-latin.woff2") format("woff2");
+  font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
@@ -34,33 +35,30 @@
 }
 
 :root {
-  --diepzee: #0B1F33;
-  --diepzee-2: #102A44;
-  --diepzee-3: #14304C;
-  --diepzee-line: #23384F;
-  --baksteen: #C0442F;
-  --baksteen-hover: #A93A27;
-  --baksteen-licht: #E2735A;
-  --nevel: #EEF2F5;
-  --leisteen: #5B6B7C;
-  --op-donker: #C5D0DB;
-  --op-donker-mute: #A9B8C7;
+  --papier: #FFFFFF;
+  --waas: #F6F7F9;
+  --lijn: #E4E7EC;
+  --inkt: #0F1720;
+  --inkt-zacht: #4A5463;
+  --inkt-gedempt: #667080;
+  --oranje: #E36A0A;         /* vlakken, knoppen, grote koppen; nooit kleine tekst */
+  --oranje-tekst: #A8480A;   /* kleine oranje tekst: labels, links, cijfers */
+  --oranje-tint: #FDEEDF;
 
-  /* Eén ondergrond voor de hele pagina: altijd Diepzee, ook in lichte modus (zoals filiptruyens.be),
-     zodat je op een groot scherm geen harde overgangen tussen secties ziet (v36). */
-  --bg: var(--diepzee);
-  --band: var(--diepzee);
-  --panel: var(--diepzee-2);
-  --ink: #FFFFFF;
-  --ink-soft: var(--op-donker);
-  --line: var(--diepzee-line);
-  --line-strong: #34506B;
-  --accent-text: var(--baksteen-licht);
+  /* Eén lichte ondergrond voor de hele pagina; tussen de secties een dunne lijn (v43). */
+  --bg: var(--papier);
+  --band: var(--papier);
+  --panel: var(--waas);
+  --ink: var(--inkt);
+  --ink-soft: var(--inkt-zacht);
+  --line: var(--lijn);
+  --line-strong: var(--inkt-gedempt);
+  --accent-text: var(--oranje-tekst);
 
-  --sans: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --sans: "Geist", "Segoe UI", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
   --wrap: 1120px;
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -71,7 +69,7 @@ body {
   color: var(--ink);
   font-family: var(--sans);
   font-size: 17px;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -88,64 +86,61 @@ a { color: inherit; }
 }
 
 /* Logo: beeldmerk Lens + woordmerk */
-.logo { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; color: #FFFFFF; }
+.logo { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; color: var(--inkt); }
 .logo svg { width: 46px; height: 46px; flex: none; }
-.logo .rule { width: 1px; height: 34px; background: var(--diepzee-line); }
+.logo .rule { width: 1px; height: 34px; background: var(--lijn); }
 .logo .words { display: flex; flex-direction: column; gap: 6px; }
-.logo .name { font-size: 21px; font-weight: 700; letter-spacing: 0.14em; line-height: 1; }
-.logo .by { font-size: 8.5px; font-weight: 600; letter-spacing: 0.22em; line-height: 1.1; color: var(--op-donker-mute); }
-.logo .by b { font-weight: 800; color: #FFFFFF; }
+.logo .name { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+.logo .by { font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: 0.08em; line-height: 1.1; text-transform: uppercase; color: var(--inkt-gedempt); }
 
 /* Kop */
-.hero { position: relative; overflow: hidden; background: var(--diepzee); color: #FFFFFF; }
+.hero { position: relative; overflow: hidden; background: var(--papier); color: var(--inkt); }
 .hero .lens-bg { position: absolute; right: -300px; top: -180px; width: 900px; height: 900px; pointer-events: none; }
 .hero .wrap { position: relative; }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 32px 0; }
-.top .mail { font-size: 15px; font-weight: 600; color: var(--op-donker); text-decoration: none; }
-.top .mail:hover { color: #FFFFFF; }
+.top .mail { font-size: 15px; font-weight: 600; color: var(--inkt-zacht); text-decoration: none; }
+.top .mail:hover { color: var(--inkt); }
 .hero-body { padding: 88px 0 80px; max-width: 920px; }  /* breed genoeg voor "Van idee tot AI met waarde," op één regel */
-.hero .label { color: var(--baksteen-licht); }
+.hero .label { color: var(--oranje-tekst); }
 .hero h1 {
   margin: 20px 0 0;
   font-size: clamp(34px, 5.2vw, 56px);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.04;
 }
-.hero h1 span { color: var(--baksteen-licht); }
-.hero .lead { margin: 32px 0 0; max-width: 780px; font-size: 20px; font-weight: 500; line-height: 1.5; color: var(--op-donker); }
-.hero .lead strong { font-weight: 700; color: #FFFFFF; }
-/* Knoppen zoals op filiptruyens.be: compact, lijnicoon, hoofdknop in Baksteen, de rest met een rand. */
+.hero h1 span { color: var(--oranje); }
+.hero .lead { margin: 32px 0 0; max-width: 780px; font-size: 20px; font-weight: 500; line-height: 1.5; color: var(--inkt-zacht); }
+.hero .lead strong { font-weight: 700; color: var(--inkt); }
+/* Knoppen zoals op filiptruyens.be: compact, lijnicoon, hoofdknop in oranje met tekst in inkt, de rest met een rand. */
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 13px 14px; border-radius: 10px;
   font: 700 15px/1 var(--sans); text-decoration: none;
-  background: var(--baksteen); color: #FFFFFF; border: 1px solid var(--baksteen);
+  background: var(--oranje); color: var(--inkt); border: 1px solid var(--oranje);
   transition: background-color .15s ease, border-color .15s ease, color .15s ease;
 }
-.btn:hover { background: var(--baksteen-hover); border-color: var(--baksteen-hover); color: #FFFFFF; }
+.btn:hover { background: var(--oranje-tekst); border-color: var(--oranje-tekst); color: #FFFFFF; }
 .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line-strong); }
 .btn.ghost:hover { border-color: var(--ink); background: transparent; color: var(--ink); }
-.hero .btn.ghost { color: #FFFFFF; border-color: #34506B; }
-.hero .btn.ghost:hover { border-color: #FFFFFF; }
 .btn svg { width: 16px; height: 16px; flex: none; }
-.tagline { margin: 0; border-bottom: 1px solid var(--diepzee-line); padding: 0 0 24px; font-size: 15px; font-weight: 600; color: var(--op-donker-mute); }
+.tagline { margin: 0; border-bottom: 1px solid var(--lijn); padding: 0 0 24px; font-size: 15px; font-weight: 600; color: var(--inkt-gedempt); }
 
 /* Diensten */
 .services { padding: 88px 0; }
 .services .steps { margin-top: 40px; }
 /* Tarief per stap */
 .step .tarief { margin: 4px 0 0 16px; font-size: 14px; color: var(--ink-soft); }
-.step .tarief b { font-weight: 800; letter-spacing: 0.06em; color: var(--accent-text); }
+.step .tarief b { font-weight: 700; letter-spacing: 0.06em; color: var(--accent-text); }
 .rates-note { margin: 24px 0 0; max-width: 760px; font-size: 16px; color: var(--ink-soft); }
-.rates-note .eur { font-weight: 800; letter-spacing: 0.06em; color: var(--accent-text); }
+.rates-note .eur { font-weight: 700; letter-spacing: 0.06em; color: var(--accent-text); }
 .section-head { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
-.section-head h2 { margin: 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; }
+.section-head h2 { margin: 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .cards { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .card { padding: 30px 28px 32px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
 .card .title { display: flex; align-items: flex-start; gap: 12px; }
-.card .dot { flex: none; width: 10px; height: 10px; margin-top: 9px; border-radius: 50%; background: var(--baksteen); }
+.card .dot { flex: none; width: 10px; height: 10px; margin-top: 9px; border-radius: 50%; background: var(--oranje); }
 .card h3 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; }
 .card p { margin: 10px 0 0; padding-left: 22px; font-size: 16px; color: var(--ink-soft); }
 .card { display: flex; flex-direction: column; }
@@ -155,29 +150,28 @@ a { color: inherit; }
 .traject { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--line); }
 .traject h3 { margin: 14px 0 0; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
 .steps { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; counter-reset: stap; }
-.step { padding: 18px 16px 20px; border: 1px solid var(--line); border-top: 3px solid var(--baksteen); border-radius: 12px; background: var(--panel); }
+.step { padding: 18px 16px 20px; border: 1px solid var(--line); border-top: 3px solid var(--oranje); border-radius: 12px; background: var(--panel); }
 .step .n { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--accent-text); }
 .step h4 { margin: 6px 0 0; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
 .step .who { display: flex; align-items: flex-start; gap: 8px; margin: 6px 0 0; font-size: 14px; font-weight: 700; color: var(--ink); }
-.step .who::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--baksteen); }
+.step .who::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--oranje); }
 .step ul { list-style: none; margin: 12px 0 0; padding: 0; }
 .step li { position: relative; padding-left: 14px; margin-top: 6px; font-size: 15px; line-height: 1.45; color: var(--ink-soft); }
 .step li a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
 .step li a:hover { text-decoration-color: currentColor; }
-.step li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--baksteen); }
+.step li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--oranje); }
 
 /* Van second brain naar company brain */
 .brain { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: start; }
-.brain-sec { padding: 88px 0; background: var(--diepzee); color: var(--ink);
-  --ink: #FFFFFF; --ink-soft: var(--op-donker); --line: var(--diepzee-line); --accent-text: var(--baksteen-licht); }
-.brain h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; }
+.brain-sec { padding: 88px 0; }
+.brain h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .brain p.text { margin: 16px 0 0; font-size: 17px; color: var(--ink-soft); }
 .brain p.text strong { font-weight: 700; color: var(--ink); }
 .nobr { white-space: nowrap; }
 .needs { list-style: none; margin: 0; padding: 0; }
 .needs li { display: flex; align-items: baseline; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 16px; font-weight: 600; }
 .needs li:last-child { border-bottom: 1px solid var(--line); }
-.needs li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--baksteen); transform: translateY(-1px); }
+.needs li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--oranje); transform: translateY(-1px); }
 .needs.fde { margin-top: 20px; }
 .needs.blocks { margin-top: 20px; }
 
@@ -194,12 +188,10 @@ a { color: inherit; }
 /* Herkenbaar en Controle: tekst links, lijst rechts */
 .pain { padding: 88px 0; }
 .split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: start; }
-.split h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; }
+.split h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .split p.text { margin: 16px 0 0; font-size: 17px; color: var(--ink-soft); }
 .split p.text strong { font-weight: 700; color: var(--ink); }
-.dark-sec { padding: 88px 0; background: var(--diepzee); color: var(--ink);
-  --ink: #FFFFFF; --ink-soft: var(--op-donker); --line: var(--diepzee-line); --accent-text: var(--baksteen-licht); }
-.dark-sec a { color: #FFFFFF; }
+.dark-sec { padding: 88px 0; }   /* de naam is van huisstijl 3; de sectie is nu licht */
 .needs.own-list li { font-weight: 500; color: var(--ink-soft); }
 .needs.own-list li b { font-weight: 700; color: var(--ink); }
 /* Voor wie */
@@ -212,19 +204,19 @@ a { color: inherit; }
 /* Over Filip */
 .about { background: var(--band); padding: 88px 0; }
 .about .grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: start; }
-.about h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; }
+.about h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .about p.text { margin: 20px 0 0; font-size: 17px; color: var(--ink-soft); }
 .label.mute { margin-bottom: 14px; color: var(--ink-soft); }
 .stats { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .stats li { display: flex; align-items: baseline; gap: 20px; padding: 20px 0; border-top: 1px solid var(--line); }
 .stats li:last-child { border-bottom: 1px solid var(--line); }
-.stats .n { min-width: 92px; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.stats .n { min-width: 92px; font-size: 40px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
 .stats .t { font-size: 16px; color: var(--ink-soft); }
 
 /* Contact */
 .contact { padding: 88px 0; }
 .contact .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: start; }
-.contact h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; }
+.contact h2 { margin: 14px 0 0; font-size: clamp(28px, 3.6vw, 38px); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
 .contact dl { margin: 0; display: grid; grid-template-columns: auto 1fr; column-gap: 20px; row-gap: 12px; font-size: 17px; }
 .contact dt { font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--accent-text); padding-top: 4px; }
 .contact dd { margin: 0; font-weight: 600; }
@@ -244,7 +236,7 @@ main > section + section::before, .foot::before {
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 .foot .company { flex-basis: 100%; }
 
-a:focus-visible { outline: 2px solid var(--baksteen-licht); outline-offset: 3px; border-radius: 4px; }
+a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; border-radius: 4px; }
 
 @media (max-width: 900px) {
   .cards { grid-template-columns: minmax(0, 1fr); }
@@ -262,8 +254,8 @@ a:focus-visible { outline: 2px solid var(--baksteen-licht); outline-offset: 3px;
   .top { padding: 22px 0; }
   .top .mail { display: none; }
   .logo svg { width: 40px; height: 40px; }
-  .logo .name { font-size: 18px; }
-  .logo .by { font-size: 7.5px; }
+  .logo .name { font-size: 19px; }
+  .logo .by { font-size: 9px; }
   .hero .lens-bg { width: 560px; height: 560px; right: -260px; top: -120px; }
   .hero-body { padding: 40px 0 48px; }
   .hero .lead { font-size: 18px; }
@@ -286,22 +278,22 @@ a:focus-visible { outline: 2px solid var(--baksteen-licht); outline-offset: 3px;
 
 <header class="hero">
   <svg class="lens-bg" viewBox="0 0 48 48" aria-hidden="true">
-    <path d="M24 11.88 A14 14 0 0 1 24 36.12 A14 14 0 0 1 24 11.88 Z" fill="#102A44"/>
-    <circle cx="17" cy="24" r="14" fill="none" stroke="#14304C" stroke-width="3.5"/>
-    <circle cx="31" cy="24" r="14" fill="none" stroke="#14304C" stroke-width="3.5"/>
+    <path d="M24 11.88 A14 14 0 0 1 24 36.12 A14 14 0 0 1 24 11.88 Z" fill="#FDEEDF"/>
+    <circle cx="17" cy="24" r="14" fill="none" stroke="#F6F7F9" stroke-width="3.5"/>
+    <circle cx="31" cy="24" r="14" fill="none" stroke="#F6F7F9" stroke-width="3.5"/>
   </svg>
   <div class="wrap">
     <nav class="top" aria-label="Hoofdmenu">
       <a class="logo" href="/" aria-label="AI Advisory by Fender ICT, naar de startpagina">
         <svg viewBox="1.25 8.25 45.5 31.5" aria-hidden="true">
-          <path d="M24 11.88 A14 14 0 0 1 24 36.12 A14 14 0 0 1 24 11.88 Z" fill="#C0442F"/>
-          <circle cx="17" cy="24" r="14" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
-          <circle cx="31" cy="24" r="14" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+          <path d="M24 11.88 A14 14 0 0 1 24 36.12 A14 14 0 0 1 24 11.88 Z" fill="#E36A0A"/>
+          <circle cx="17" cy="24" r="14" fill="none" stroke="#0F1720" stroke-width="3.5"/>
+          <circle cx="31" cy="24" r="14" fill="none" stroke="#0F1720" stroke-width="3.5"/>
         </svg>
         <span class="rule" aria-hidden="true"></span>
         <span class="words" aria-hidden="true">
-          <span class="name">AI ADVISORY</span>
-          <span class="by">BY <b>FENDER ICT</b> (EST. 1999)</span>
+          <span class="name">AI Advisory</span>
+          <span class="by">by Fender ICT</span>
         </span>
       </a>
       <a class="mail" href="mailto:filip@fenderict.be">filip@fenderict.be</a>
@@ -501,7 +493,7 @@ a:focus-visible { outline: 2px solid var(--baksteen-licht); outline-offset: 3px;
 
 <footer class="foot">
   <div class="wrap">
-    <span>Bijgewerkt op 26 november 2026 · v42 · Deze site gebruikt geen cookies</span>
+    <span>Bijgewerkt op 3 december 2026 · v43 · Deze site gebruikt geen cookies</span>
     <span class="company">Fender ICT bv · Goudbloemlaan 12, 2970 Schilde, België · Ondernemingsnummer BE0465.243.969 · RPR Antwerpen, afdeling Antwerpen</span>
   </div>
 </footer>
