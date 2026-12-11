@@ -133,7 +133,7 @@ a { color: inherit; }
 /* Tarief per stap */
 .step .tarief { margin: 4px 0 0 16px; font-size: 14px; color: var(--ink-soft); }
 .step .tarief { display: flex; align-items: center; gap: 8px; }
-.step .tarief .gratis { font-weight: 600; color: var(--accent-text); }
+.step .tarief .gratis { font-weight: 600; color: var(--oranje); }
 .niveau { display: inline-flex; align-items: flex-end; gap: 3px; height: 14px; vertical-align: -1px; }
 .niveau i { display: block; width: 5px; border-radius: 2px; background: var(--inkt-gedempt); opacity: .3; }
 .niveau i:nth-child(1) { height: 6px; } .niveau i:nth-child(2) { height: 10px; } .niveau i:nth-child(3) { height: 14px; }
@@ -169,8 +169,10 @@ a { color: inherit; }
 /* Van second brain naar company brain */
 .brain { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 64px; align-items: start; }
 .lijstkop { margin: 0 0 16px; }
-.ster { font-size: .5em; font-weight: 500; vertical-align: super; line-height: 0; margin-left: 1px; }
+.ster { font-size: .5em; font-weight: 500; color: var(--oranje); vertical-align: super; line-height: 0; margin-left: 1px; }
+li .ster { font-size: .75em; font-weight: 700; margin-left: 2px; }  /* in kleine tekst (Jouw IP) is .5em te klein */
 .voetnoot { font-size: 13.5px; font-weight: 400; color: var(--inkt-gedempt); }
+.voetnoot .vster { color: var(--oranje); font-weight: 700; }
 .voetnoot.rechts { margin: 40px 0 0; text-align: right; }
 main > section.met-voetnoot { padding-bottom: 24px; }
 .split > .voetnoot.rechts { grid-column: 1 / -1; margin-top: -24px; }
@@ -324,7 +326,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
       </div>
     </div>
 
-    <p class="tagline"><span>Helder advies. Veilig vooruit.</span><span class="voetnoot">* SaaS = Software-as-a-Service</span></p>
+    <p class="tagline"><span>Helder advies. Veilig vooruit.</span><span class="voetnoot"><span class="vster">*</span> SaaS = Software-as-a-Service</span></p>
   </div>
 </header>
 
@@ -334,15 +336,15 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
       <div>
         <p class="label">Waarom nu</p>
         <h2 id="waarom">Bouwen is goedkoper geworden dan huren.</h2>
-        <p class="text">Vandaag huur je software die voor duizend bedrijven tegelijk gemaakt is. Het pakket bepaalt hoe je werkt, en wat er niet in past, hou je bij in Excel.</p>
+        <p class="text">Vandaag huur je software die voor tientallen bedrijven of meer tegelijk gemaakt is. Het pakket bepaalt hoe je werkt, en wat er niet in past, hou je bij in Excel.</p>
         <p class="text">Wat vroeger een team ontwikkelaars en een jaar werk vroeg, bouw je nu met AI in weken.</p>
       </div>
       <div>
       <p class="label lijstkop">Old-school IT</p>
       <ul class="needs own-list">
-        <li><span><b>Dure licenties.</b> Je betaalt per gebruiker, elk jaar meer.</span></li>
+        <li><span><b>Dure licenties.</b> Je betaalt een forfait of per gebruiker, elk jaar meer.</span></li>
         <li><span><b>Duur onderhoud.</b> Elke aanpassing is een offerte.</span></li>
-        <li><span><b>Ondermaatse dienstverlening.</b> Een incident of een wijziging duurt weken.</span></li>
+        <li><span><b>Ondermaatse dienstverlening.</b> Een incident oplossen of een wijziging aanbrengen duurt weken.</span></li>
         <li><span><b>Lock-in.</b> Je IT-leverancier heeft de controle over je data en bepaalt mee hoe je werkt. Overstappen is duur, dus je blijft.</span></li>
       </ul>
       </div>
@@ -366,7 +368,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
         <li><span><b>Exit.</b> Je kunt morgen verder zonder Filip.</span></li>
       </ul>
       </div>
-    <p class="voetnoot rechts">* IP = Intellectual Property</p>
+    <p class="voetnoot rechts"><span class="vster">*</span> IP = Intellectual Property</p>
     </div>
   </section>
 
@@ -381,8 +383,8 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
           <span class="n">01</span>
           <h4>Meelopen</h4>
           <p class="who">Advies</p>
-          <p class="tarief"><b class="gratis">1 dag, gratis</b></p>
-          <ul><li>Filip loopt mee in je bedrijf</li><li>Hij leert waar het wringt</li></ul>
+          <p class="tarief"><b class="gratis">½ dag, gratis</b></p>
+          <ul><li>Filip loopt mee in je bedrijf</li><li>Hij zoekt uit waar het wringt</li></ul>
         </li>
         <li class="step" id="cartografie">
           <span class="n">02</span>
@@ -478,7 +480,7 @@ a:focus-visible { outline: 2px solid var(--oranje-tekst); outline-offset: 3px; b
 
 <footer class="foot">
   <div class="wrap">
-    <span>Bijgewerkt op 3 december 2026 · v53 · Deze site gebruikt geen cookies</span>
+    <span>Bijgewerkt op 11 december 2026 · v54 · Deze site gebruikt geen cookies</span>
     <span class="company">Fender ICT bv · Goudbloemlaan 12, 2970 Schilde, België · Ondernemingsnummer BE0465.243.969 · RPR Antwerpen, afdeling Antwerpen</span>
   </div>
 </footer>
